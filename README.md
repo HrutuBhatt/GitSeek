@@ -69,7 +69,7 @@ ghx issues --repo microsoft/vscode --label "good first issue"
 ### 6. User Profiles
 Check stats for any GitHub user.
 ```bash
-ghx user gaearon
+ghx user HrutuBhatt
 ```
 
 ## 🏗️ Project Structure
